@@ -22,6 +22,46 @@
   },
   {
     "adult": false,
+    "backdrop_path": "/dc0JQTn0ah1a8tGk6yajsKAza7Y.jpg",
+    "genre_ids": [
+      27
+    ],
+    "id": 1851570,
+    "title": "Samsara",
+    "original_language": "hi",
+    "original_title": "Samsara",
+    "overview": "A boy's mind, crippled by his possessive mother moulding him into her mirror image, is left drifting between life and the dead world when she is mysteriously murdered.",
+    "popularity": 0,
+    "poster_path": "/sQ6vEe7c6fRF6yI5uKJJVHUr9De.jpg",
+    "release_date": "28/11/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      35
+    ],
+    "id": 1846968,
+    "title": "Kya Thhe?",
+    "original_language": "hi",
+    "original_title": "क्या थे?",
+    "overview": "Waydant and Pakeezah, two playwrights who have fallen under dire circumstances within the confines of a Mumbai under emergency, decide to meet with the big fish of the industry to pitch their play- all while the revolutionaries grows increasingly agitated. What ensues is an epic spanning years, grappling with today’s mumbai, good music and love.",
+    "popularity": 0.026,
+    "poster_path": "/vQG4UaUAekiw92NDpswScM5BJRS.jpg",
+    "release_date": "28/11/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
     "backdrop_path": "/1duOP8BcdgzeEHmcE3bigpuzkMP.jpg",
     "genre_ids": [
       18

@@ -135,6 +135,26 @@
     "genre_ids": [
       18
     ],
+    "id": 1843312,
+    "title": "State of Ramadhani",
+    "original_language": "gu",
+    "original_title": "State of Ramadhani",
+    "overview": "A practical man and his deeply spiritual wife navigate life's challenges as their contrasting beliefs are tested. Their emotional journey explores the delicate balance between faith and reason and the love that holds their family together.",
+    "popularity": 0.0713,
+    "poster_path": "/4e4u1bDIy38lv5NPaEaStHO5xiy.jpg",
+    "release_date": "19/06/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      18
+    ],
     "id": 1706764,
     "title": "Jindagi Once More",
     "original_language": "gu",
