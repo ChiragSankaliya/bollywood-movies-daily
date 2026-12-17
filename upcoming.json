@@ -163,7 +163,7 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "backdrop_path": "/v8azR1MSD7f7kzEasyhwXST5DkA.jpg",
     "genre_ids": [
       28,
       53
@@ -199,6 +199,27 @@
     "popularity": 0.6819,
     "poster_path": "/5PJNeckEmOcMVh8xT4YVjdUf5nj.jpg",
     "release_date": "25/12/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      18,
+      53
+    ],
+    "id": 1857943,
+    "title": "We Cry Together",
+    "original_language": "hi",
+    "original_title": "We Cry Together",
+    "overview": "A romantic drama thriller about Ayaan who is frustrated by his constant arguments with his partner Amira. He discovers a mysterious pamphlet promising to fulfil any wish. Upon accepting the offer, he awakens to find that both Ayaan and Amira have shockingly lost all ability to communicate leaving them only with each other to resolve their differences.",
+    "popularity": 0.3054,
+    "poster_path": "/x3G1hMMC7fj9kKYCWmtUW3Am1uM.jpg",
+    "release_date": "26/12/2026",
     "softcore": false,
     "video": false,
     "vote_average": 0,

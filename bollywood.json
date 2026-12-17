@@ -1,6 +1,67 @@
 [
   {
     "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      18
+    ],
+    "id": 1831031,
+    "title": "Under The Turban",
+    "original_language": "hi",
+    "original_title": "Under The Turban",
+    "overview": "In a patriarchal Rajasthani home, Rekha and Rashmi bond over shared oppression. Their quiet resistance turns into defiance, provoking the patriarch's harsh control. Their struggle ends in silence, leaving only the echo of unheard voices.",
+    "popularity": 0.2775,
+    "poster_path": "/vP8pxKsAcVvgMEjkmxMqE08H2Qu.jpg",
+    "release_date": "17/12/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      18
+    ],
+    "id": 1830823,
+    "title": "Gurucharan from Pindi",
+    "original_language": "hi",
+    "original_title": "पिंडी दे गुरुचरण",
+    "overview": "A deeply human story of sacrifice and misunderstood identity, the film explores the enduring spirit of compassion within the Sikh community, based on the celebrated story ‘Sardar Ji’ by the renowned writer, filmmaker, and producer Khwaja Ahmad Abbas.",
+    "popularity": 0.2376,
+    "poster_path": "/djN4emwU0JQgcolskpFODTxX6wr.jpg",
+    "release_date": "17/12/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "id": 1417487,
+    "title": "Chor Nikal Ke Bhaga 2",
+    "original_language": "hi",
+    "original_title": "चोर निकल के भागा २",
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "popularity": 2.2196,
+    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "release_date": "17/12/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
     "backdrop_path": "/1EwD54ecSu11tA8n4uCbQIkaOJC.jpg",
     "genre_ids": [
       18,
@@ -435,6 +496,28 @@
     "video": false,
     "vote_average": 0,
     "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/8flf9C0icBIopZw6Un5NxvWeBAn.jpg",
+    "genre_ids": [
+      28,
+      10749,
+      53
+    ],
+    "id": 1510775,
+    "title": "Gunmaaster G9",
+    "original_language": "hi",
+    "original_title": "Gunmaaster G9",
+    "overview": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary.",
+    "popularity": 2.8398,
+    "poster_path": "/pmJorxOA59nc6u5xiPhQm9QZOPs.jpg",
+    "release_date": "27/11/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7,
+    "vote_count": 1,
     "media_type": "movie"
   },
   {
@@ -1110,8 +1193,8 @@
     "release_date": "05/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 7.368,
-    "vote_count": 95,
+    "vote_average": 7.4,
+    "vote_count": 96,
     "media_type": "movie"
   },
   {
@@ -1765,7 +1848,7 @@
     "original_title": "प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",
     "overview": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
     "popularity": 12.4026,
-    "poster_path": "/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+    "poster_path": "/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
     "release_date": "16/10/2026",
     "softcore": false,
     "video": false,
@@ -1778,7 +1861,8 @@
     "backdrop_path": "/rbjC0UFNXP4AW0XrVrUWQVPNFGZ.jpg",
     "genre_ids": [
       27,
-      35
+      35,
+      18
     ],
     "id": 1710034,
     "title": "Afreet - A Never Ending Night",
@@ -5736,8 +5820,8 @@
     "release_date": "18/03/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 7.274,
-    "vote_count": 188,
+    "vote_average": 7.257,
+    "vote_count": 189,
     "media_type": "movie"
   },
   {
@@ -6532,72 +6616,6 @@
     "overview": "Harsh Gujral's first comedy special uploaded online",
     "popularity": 0.3787,
     "poster_path": "/6Cen02RzAb206NdsmZPBxwEP60n.jpg",
-    "release_date": "06/02/2026",
-    "softcore": false,
-    "video": false,
-    "vote_average": 0,
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/oN0wVmhRCcXLlbULOmJtAaA9lTZ.jpg",
-    "genre_ids": [
-      28,
-      18
-    ],
-    "id": 1632280,
-    "title": "The Return of the Army Man",
-    "original_language": "hi",
-    "original_title": "The Return of the Army Man",
-    "overview": "The murder of an innocent civilian by the Gange's war fighters ignites the fury of Tiger, an army man who embarks on a relentless path of revenge. As he delivers justice, the law ultimately stands with him, blurring the line between vengeance and righteousness.",
-    "popularity": 0.5799,
-    "poster_path": "/l8g0K2RaZTJEZlmluBl7Fp659Li.jpg",
-    "release_date": "06/02/2026",
-    "softcore": false,
-    "video": false,
-    "vote_average": 8,
-    "vote_count": 1,
-    "media_type": "movie"
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/yD4x8CArCcUzEeLfDUaYjG2sslb.jpg",
-    "genre_ids": [
-      35,
-      27,
-      53
-    ],
-    "id": 1632098,
-    "title": "Zorr",
-    "original_language": "hi",
-    "original_title": "Zorr",
-    "overview": "Two friends wake up in their office to find the city overrun by zombies after a mysterious outbreak. As they struggle to survive, hidden tensions, broken relationships, and selfish choices turn their escape into a deadly game. Will they make it out alive?",
-    "popularity": 0.581,
-    "poster_path": "/ncT677pyNueoSmgB6v1o2S3uI2k.jpg",
-    "release_date": "06/02/2026",
-    "softcore": false,
-    "video": false,
-    "vote_average": 4,
-    "vote_count": 1,
-    "media_type": "movie"
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/5pldneH6NuuSsTDGlh5xFo5ta0Y.jpg",
-    "genre_ids": [
-      18,
-      10749,
-      80,
-      53
-    ],
-    "id": 1626312,
-    "title": "Paro Pinaki Ki Kahani",
-    "original_language": "hi",
-    "original_title": "Paro Pinaki Ki Kahani",
-    "overview": "A manhole cleaner and vegetable vendor fall in love during secret meetings in a train bathroom. When she stops appearing, he begins a dangerous search to find her.",
-    "popularity": 0.5003,
-    "poster_path": "/mU8MoyOmXNJCru3ys11h6jGvQZn.jpg",
     "release_date": "06/02/2026",
     "softcore": false,
     "video": false,

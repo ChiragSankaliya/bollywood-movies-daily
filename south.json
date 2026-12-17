@@ -43,6 +43,28 @@
     "adult": false,
     "backdrop_path": null,
     "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "id": 1619638,
+    "title": "Idupu Kayitham",
+    "original_language": "te",
+    "original_title": "ఇడుపు కాయితం",
+    "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
+    "popularity": 10.8111,
+    "poster_path": "/dJ5C16tdpi1OJ5wGAlZUi3AlkAI.jpg",
+    "release_date": "10/12/2026",
+    "softcore": false,
+    "video": false,
+    "vote_average": 4,
+    "vote_count": 1,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
       28,
       18,
       12
@@ -306,7 +328,7 @@
     "release_date": "20/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 9.333,
+    "vote_average": 9.3,
     "vote_count": 3,
     "media_type": "movie"
   },
@@ -323,7 +345,7 @@
     "original_title": "ఈNఈ Repeat",
     "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
     "popularity": 5.0884,
-    "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+    "poster_path": "/lyQW4uFvoHWBOYo3WWF3Ke57PPV.jpg",
     "release_date": "18/11/2026",
     "softcore": false,
     "video": false,
@@ -432,8 +454,8 @@
     "release_date": "12/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 6.5,
-    "vote_count": 2,
+    "vote_average": 6.3,
+    "vote_count": 3,
     "media_type": "movie"
   },
   {
@@ -454,8 +476,8 @@
     "release_date": "12/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 6.6,
-    "vote_count": 5,
+    "vote_average": 6.167,
+    "vote_count": 6,
     "media_type": "movie"
   },
   {
@@ -541,8 +563,8 @@
     "release_date": "30/10/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 5.3,
-    "vote_count": 7,
+    "vote_average": 5.25,
+    "vote_count": 8,
     "media_type": "movie"
   },
   {
@@ -1447,8 +1469,8 @@
     "release_date": "20/08/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 6.485,
-    "vote_count": 33,
+    "vote_average": 6.471,
+    "vote_count": 34,
     "media_type": "movie"
   },
   {
@@ -2605,8 +2627,8 @@
     "release_date": "03/06/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 5.643,
-    "vote_count": 77,
+    "vote_average": 5.622,
+    "vote_count": 78,
     "media_type": "movie"
   },
   {
@@ -5476,7 +5498,7 @@
     "release_date": "29/10/2025",
     "softcore": false,
     "video": false,
-    "vote_average": 6.565,
+    "vote_average": 6.6,
     "vote_count": 54,
     "media_type": "movie"
   },
