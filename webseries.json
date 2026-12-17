@@ -43,8 +43,8 @@
     "first_air_date": "2018-11-15",
     "softcore": false,
     "name": "Mirzapur",
-    "vote_average": 8,
-    "vote_count": 207,
+    "vote_average": 8.002,
+    "vote_count": 208,
     "media_type": "tv",
     "release_date": "15/11/2018"
   },
@@ -68,8 +68,8 @@
     "first_air_date": "2018-07-06",
     "softcore": false,
     "name": "Sacred Games",
-    "vote_average": 7.8,
-    "vote_count": 278,
+    "vote_average": 7.781,
+    "vote_count": 279,
     "media_type": "tv",
     "release_date": "06/07/2018"
   }
