@@ -10,7 +10,7 @@
     "original_language": "te",
     "original_title": "THE TURN",
     "overview": "The story follows Priya and Aarya's close bond, shifting between her present-day sadness after they drifted apart and warm memories of their past. Flashbacks of their easy laughter and unspoken feelings constantly contrast against the quiet emptiness of her current life. What started as lighthearted closeness now lingers as a bittersweet longing in memories that stay behind long after they have gone their separate ways.",
-    "popularity": 0.6409,
+    "popularity": 0.6825,
     "poster_path": "/eA82zgNHCTdXd4naoK22uMCpo9G.jpg",
     "release_date": "19/12/2026",
     "softcore": false,
@@ -121,8 +121,8 @@
     "release_date": "10/12/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 4,
-    "vote_count": 1,
+    "vote_average": 6.5,
+    "vote_count": 2,
     "media_type": "movie"
   },
   {
@@ -281,7 +281,7 @@
     "original_title": "భోగి",
     "overview": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
     "popularity": 3.6892,
-    "poster_path": "/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+    "poster_path": "/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
     "release_date": "27/11/2026",
     "softcore": false,
     "video": false,
@@ -547,7 +547,7 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/pwZgJ1gFPNUWxUhWLQUpyqY08az.jpg",
+    "backdrop_path": "/cjZvFpROaySXNKcaIM7tYWo9Dsm.jpg",
     "genre_ids": [
       28,
       878,
@@ -559,7 +559,7 @@
     "original_title": "కిల్లర్",
     "overview": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
     "popularity": 1.6392,
-    "poster_path": "/mDP9PWVQyAdCey1JCrl6Xs3YrgZ.jpg",
+    "poster_path": "/hCFvyAsjLtvQAPcBKlWyOtjWZiM.jpg",
     "release_date": "30/10/2026",
     "softcore": false,
     "video": false,
@@ -607,7 +607,7 @@
     "release_date": "30/10/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 5.2,
+    "vote_average": 5.25,
     "vote_count": 8,
     "media_type": "movie"
   },
@@ -710,27 +710,6 @@
     "video": false,
     "vote_average": 5,
     "vote_count": 2,
-    "media_type": "movie"
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/lqE6OluU5yliQRH6bnEsXZT94O7.jpg",
-    "genre_ids": [
-      18,
-      10751
-    ],
-    "id": 1555847,
-    "title": "Garividi Lakshmi",
-    "original_language": "te",
-    "original_title": "గరివిడి లక్ష్మి",
-    "overview": "A gifted folk singer from North Andhra rises to fame through her captivating voice and Burra Katha performances, only to mysteriously disappear at the height of her popularity. Years later, a man sets out to unravel the mystery. What happened to Garividi Lakshmi?",
-    "popularity": 1.4968,
-    "poster_path": "/qhZ01fVnKZ39zSboOgHWZ648wxa.jpg",
-    "release_date": "16/10/2026",
-    "softcore": false,
-    "video": false,
-    "vote_average": 5,
-    "vote_count": 1,
     "media_type": "movie"
   },
   {
@@ -914,7 +893,7 @@
     "title": "SI Yugandhar",
     "original_language": "te",
     "original_title": "SI Yugandhar",
-    "overview": "An honest cop's discovery of a mysterious body launches a high-stakes investigation, forcing him to uncover a dark web of secrets hidden beneath the city's surface.",
+    "overview": "When a body missing from police custody turns up under harrowing circumstances, a honest cop Yugandhar launches a perilous investigation into a mysterious figure, forcing him to uncover a dark web of secrets hidden beneath the city's surface.",
     "popularity": 0.8477,
     "poster_path": "/sCEjv2ujQeFTGJrXbZ25o3IbElg.jpg",
     "release_date": "02/10/2026",
@@ -5543,8 +5522,8 @@
     "release_date": "29/10/2025",
     "softcore": false,
     "video": false,
-    "vote_average": 6.6,
-    "vote_count": 54,
+    "vote_average": 6.573,
+    "vote_count": 55,
     "media_type": "movie"
   },
   {
@@ -7156,28 +7135,6 @@
     "video": false,
     "vote_average": 6.721,
     "vote_count": 70,
-    "media_type": "movie"
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/iiFwTyOZXxn5JGE4U8V8GlaF66G.jpg",
-    "genre_ids": [
-      10749,
-      35,
-      18
-    ],
-    "id": 1485726,
-    "title": "Sahanam",
-    "original_language": "te",
-    "original_title": "Sahanam",
-    "overview": "A failed UPI sparks a chance encounter between Adarsh and his longtime crush, Aadhya. As a playful bond blossoms in a dreamy, aesthetic world, an unexpected twist threatens it all, A tale of love, patience and a fight to make things right.",
-    "popularity": 0.2957,
-    "poster_path": "/jAvaXDDKu6mCUpzJmhY6y1Ok8sD.jpg",
-    "release_date": "29/04/2025",
-    "softcore": false,
-    "video": false,
-    "vote_average": 0,
-    "vote_count": 0,
     "media_type": "movie"
   }
 ]

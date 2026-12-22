@@ -230,6 +230,27 @@
   },
   {
     "adult": false,
+    "backdrop_path": null,
+    "genre_ids": [
+      80,
+      53
+    ],
+    "id": 1888603,
+    "title": "Baawri",
+    "original_language": "hi",
+    "original_title": "बावरी",
+    "overview": "Set in rural Rajasthan, an unlikely pair of police officers come together to investigate a series of suspicious deaths. As their contrasting personalities lead to witty exchanges and unexpected twists, each secret they uncover takes them deeper into a web of mystery.",
+    "popularity": 0,
+    "poster_path": "/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg",
+    "release_date": "08/01/2027",
+    "softcore": false,
+    "video": false,
+    "vote_average": 0,
+    "vote_count": 0,
+    "media_type": "movie"
+  },
+  {
+    "adult": false,
     "backdrop_path": "/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
     "genre_ids": [
       28,

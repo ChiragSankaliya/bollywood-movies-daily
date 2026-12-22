@@ -838,8 +838,8 @@
     "release_date": "18/07/2025",
     "softcore": false,
     "video": false,
-    "vote_average": 0,
-    "vote_count": 0,
+    "vote_average": 1,
+    "vote_count": 1,
     "media_type": "movie"
   },
   {
@@ -4963,7 +4963,7 @@
   },
   {
     "adult": false,
-    "backdrop_path": null,
+    "backdrop_path": "/rropIcBKSYJQUtHhD7TBLylwvlW.jpg",
     "genre_ids": [
       18
     ],
