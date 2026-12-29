@@ -312,8 +312,8 @@
     "release_date": "03/12/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 7,
-    "vote_count": 5,
+    "vote_average": 6.667,
+    "vote_count": 6,
     "media_type": "movie"
   },
   {
@@ -476,8 +476,8 @@
     "release_date": "20/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 8.154,
-    "vote_count": 13,
+    "vote_average": 8.071,
+    "vote_count": 14,
     "media_type": "movie"
   },
   {
@@ -625,8 +625,8 @@
     "release_date": "12/11/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 6.2,
-    "vote_count": 6,
+    "vote_average": 6.143,
+    "vote_count": 7,
     "media_type": "movie"
   },
   {
@@ -687,7 +687,7 @@
     "original_title": "#కల్ట్",
     "overview": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival.",
     "popularity": 2.5896,
-    "poster_path": "/zSRlij0VRLLpK12iKK4bUFdA2R2.jpg",
+    "poster_path": "/6HiG80mTxh5eVZ0OM5m64HmnPoo.jpg",
     "release_date": "30/10/2026",
     "softcore": false,
     "video": false,
@@ -713,7 +713,7 @@
     "release_date": "30/10/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 5.25,
+    "vote_average": 5.2,
     "vote_count": 8,
     "media_type": "movie"
   },
@@ -1013,7 +1013,6 @@
     "backdrop_path": "/hFKZK6R1iFvB1Da01rN28CqWYmi.jpg",
     "genre_ids": [
       28,
-      80,
       53
     ],
     "id": 1811964,
@@ -1152,7 +1151,7 @@
     "release_date": "23/09/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 4.591,
+    "vote_average": 4.6,
     "vote_count": 22,
     "media_type": "movie"
   },
@@ -3100,7 +3099,7 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/euCjHSke8xxzT7on7zTgtXlNknw.jpg",
+    "backdrop_path": "/nTW3pqTaiO7ZvQwYPMHnju8qaB9.jpg",
     "genre_ids": [
       53,
       18,
@@ -3112,12 +3111,12 @@
     "original_title": "రేజర్",
     "overview": "When a little girl is hunted to be killed by a powerful politician and his ruthless criminal network, an unassuming dog groomer becomes her guardian angel as her fate dangles between survival and certain death.",
     "popularity": 1.1788,
-    "poster_path": "/la5XLMTI7HpzEdrWAZe5vMtyGqt.jpg",
+    "poster_path": "/l6FVVzqj2RCDVR4EuDMIzDZEv24.jpg",
     "release_date": "08/05/2026",
     "softcore": false,
     "video": false,
-    "vote_average": 7,
-    "vote_count": 4,
+    "vote_average": 7.6,
+    "vote_count": 5,
     "media_type": "movie"
   },
   {
